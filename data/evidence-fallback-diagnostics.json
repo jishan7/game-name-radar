@@ -1,38 +1,38 @@
 {
-  "generatedAt": "2026-11-30T00:48:11.631Z",
+  "generatedAt": "2026-11-30T09:50:53.853Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2065,
+  "pendingSeo": 2064,
   "channelCounts": {
     "pending": 715,
-    "online": 1345,
-    "wiki": 5
+    "online": 1343,
+    "wiki": 6
   },
   "fastClassCounts": {
     "pending:pending": 715,
-    "online:pending": 1345,
-    "wiki:pending": 5
+    "online:pending": 1343,
+    "wiki:pending": 6
   },
   "strategicCounts": {
     "pending:0": 713,
     "online:3": 8,
     "wiki:0": 4,
-    "online:2": 620,
-    "online:1": 717,
-    "wiki:1": 1,
+    "online:2": 619,
+    "online:1": 716,
+    "wiki:1": 2,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1298
+      "count": 1296
     },
     {
       "id": "itch-newest-web",
-      "count": 1281
+      "count": 1279
     },
     {
       "id": "itch-new-feed",
-      "count": 1227
+      "count": 1226
     },
     {
       "id": "trends-rising-7d",
@@ -108,11 +108,11 @@
     },
     {
       "id": "steam-popular-new",
-      "count": 11
+      "count": 12
     },
     {
       "id": "y8-new",
-      "count": 7
+      "count": 6
     },
     {
       "id": "steam-top-wishlist",
