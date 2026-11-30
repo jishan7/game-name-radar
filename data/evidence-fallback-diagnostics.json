@@ -1,42 +1,42 @@
 {
-  "generatedAt": "2026-11-30T09:50:53.853Z",
+  "generatedAt": "2026-11-30T23:23:31.067Z",
   "totalCandidates": 3000,
   "pendingSeo": 2064,
   "channelCounts": {
-    "pending": 715,
-    "online": 1343,
-    "wiki": 6
+    "pending": 717,
+    "online": 1339,
+    "wiki": 8
   },
   "fastClassCounts": {
-    "pending:pending": 715,
-    "online:pending": 1343,
-    "wiki:pending": 6
+    "pending:pending": 717,
+    "online:pending": 1339,
+    "wiki:pending": 8
   },
   "strategicCounts": {
-    "pending:0": 713,
+    "pending:0": 715,
     "online:3": 8,
     "wiki:0": 4,
     "online:2": 619,
-    "online:1": 716,
-    "wiki:1": 2,
+    "online:1": 712,
+    "wiki:1": 4,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1296
+      "count": 1292
     },
     {
       "id": "itch-newest-web",
-      "count": 1279
+      "count": 1275
     },
     {
       "id": "itch-new-feed",
-      "count": 1226
+      "count": 1222
     },
     {
       "id": "trends-rising-7d",
-      "count": 612
+      "count": 614
     },
     {
       "id": "itch-new-popular-web",
@@ -52,7 +52,7 @@
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 289
+      "count": 290
     },
     {
       "id": "trends-rising-30d-horror-game",
@@ -60,7 +60,7 @@
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 218
+      "count": 219
     },
     {
       "id": "trends-rising-30d-indie-game",
@@ -108,7 +108,7 @@
     },
     {
       "id": "steam-popular-new",
-      "count": 12
+      "count": 14
     },
     {
       "id": "y8-new",
@@ -416,44 +416,6 @@
         "itch-new-popular-web",
         "itch-popular",
         "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Живая библиотека (Living Library)",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 17,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "Mine and Refine Incremental",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 17,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 5,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
       ]
     },
     {
@@ -814,6 +776,25 @@
       ]
     },
     {
+      "name": "Живая библиотека (Living Library)",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
+      ]
+    },
+    {
       "name": "SACRAMENT 2007",
       "channel": "online",
       "fastClass": "pending",
@@ -822,6 +803,25 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 9,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
+      ]
+    },
+    {
+      "name": "Mine and Refine Incremental",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [
