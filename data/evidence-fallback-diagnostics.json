@@ -1,24 +1,24 @@
 {
-  "generatedAt": "2026-11-30T23:23:31.067Z",
+  "generatedAt": "2026-12-01T12:13:12.425Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2064,
+  "pendingSeo": 2063,
   "channelCounts": {
     "pending": 717,
     "online": 1339,
-    "wiki": 8
+    "wiki": 7
   },
   "fastClassCounts": {
     "pending:pending": 717,
     "online:pending": 1339,
-    "wiki:pending": 8
+    "wiki:pending": 7
   },
   "strategicCounts": {
     "pending:0": 715,
     "online:3": 8,
     "wiki:0": 4,
-    "online:2": 619,
-    "online:1": 712,
-    "wiki:1": 4,
+    "online:2": 620,
+    "online:1": 711,
+    "wiki:1": 3,
     "pending:1": 2
   },
   "topSources": [
@@ -40,15 +40,15 @@
     },
     {
       "id": "itch-new-popular-web",
-      "count": 609
+      "count": 610
     },
     {
       "id": "itch-popular",
-      "count": 609
+      "count": 610
     },
     {
       "id": "trends-rising-30d",
-      "count": 462
+      "count": 463
     },
     {
       "id": "trends-rising-7d-horror-game",
@@ -56,7 +56,7 @@
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 249
+      "count": 250
     },
     {
       "id": "trends-rising-7d-indie-game",
@@ -76,11 +76,11 @@
     },
     {
       "id": "steam-latest-indie",
-      "count": 41
+      "count": 43
     },
     {
       "id": "steam-new",
-      "count": 41
+      "count": 43
     },
     {
       "id": "newgrounds-latest",
@@ -108,7 +108,7 @@
     },
     {
       "id": "steam-popular-new",
-      "count": 14
+      "count": 13
     },
     {
       "id": "y8-new",
@@ -566,6 +566,27 @@
       ]
     },
     {
+      "name": "PW7A",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 16,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 2,
+      "sourceCount": 7,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular",
+        "steam-latest-indie",
+        "steam-new"
+      ]
+    },
+    {
       "name": "Oh Shear!",
       "channel": "online",
       "fastClass": "pending",
@@ -773,6 +794,25 @@
         "itch-popular",
         "steam-latest-indie",
         "steam-new"
+      ]
+    },
+    {
+      "name": "Peaks - Servo",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
       ]
     },
     {
@@ -1086,44 +1126,6 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 9,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "Idle Watt Machine",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 6,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "Rats vs Robots",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [
