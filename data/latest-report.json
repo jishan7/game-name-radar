@@ -1,9 +1,9 @@
 {
-  "scannedAt": "2026-12-03T13:20:14.415Z",
+  "scannedAt": "2026-12-04T08:23:05.752Z",
   "targetMarket": "US_GLOBAL",
   "primaryMarket": "US",
   "referenceMarket": "WORLDWIDE",
-  "totalAdded": 290,
+  "totalAdded": 320,
   "sources": [
     {
       "ok": true,
@@ -17,14 +17,14 @@
       "sourceId": "itch-new-popular-web",
       "sourceName": "itch.io New & Popular",
       "total": 36,
-      "added": 20
+      "added": 15
     },
     {
       "ok": true,
       "sourceId": "itch-new-feed",
       "sourceName": "itch.io New Feed",
       "total": 36,
-      "added": 35
+      "added": 36
     },
     {
       "ok": true,
@@ -38,7 +38,7 @@
       "sourceId": "steam-top-wishlist",
       "sourceName": "Steam Top Wishlists",
       "total": 50,
-      "added": 20
+      "added": 34
     },
     {
       "ok": true,
@@ -73,21 +73,21 @@
       "sourceId": "crazygames-new",
       "sourceName": "CrazyGames 新游戏",
       "total": 70,
-      "added": 8
+      "added": 10
     },
     {
       "ok": true,
       "sourceId": "poki-new",
       "sourceName": "Poki 新游戏",
-      "total": 141,
-      "added": 3
+      "total": 140,
+      "added": 2
     },
     {
       "ok": true,
       "sourceId": "y8-new",
       "sourceName": "Y8 新游戏",
       "total": 72,
-      "added": 48
+      "added": 47
     },
     {
       "ok": false,
@@ -100,37 +100,42 @@
       "sourceId": "lagged-new",
       "sourceName": "Lagged 新游戏",
       "total": 82,
-      "added": 4
+      "added": 0
     },
     {
-      "ok": false,
+      "ok": true,
       "sourceId": "trends-rising-7d-itch-io",
       "sourceName": "Trends上涨 7天 · itch io",
-      "error": "Unexpected token '<', \"<html lang\"... is not valid JSON"
+      "total": 7,
+      "added": 6
     },
     {
-      "ok": false,
+      "ok": true,
       "sourceId": "trends-rising-30d-itch-io",
       "sourceName": "Trends上涨 30天 · itch io",
-      "error": "Unexpected token '<', \"<html lang\"... is not valid JSON"
+      "total": 12,
+      "added": 3
     },
     {
-      "ok": false,
+      "ok": true,
       "sourceId": "trends-rising-7d-indie-game",
       "sourceName": "Trends上涨 7天 · indie game",
-      "error": "Unexpected token '<', \"<html lang\"... is not valid JSON"
+      "total": 5,
+      "added": 5
     },
     {
-      "ok": false,
+      "ok": true,
       "sourceId": "trends-rising-30d-indie-game",
       "sourceName": "Trends上涨 30天 · indie game",
-      "error": "Unexpected token '<', \"<html lang\"... is not valid JSON"
+      "total": 18,
+      "added": 7
     },
     {
-      "ok": false,
+      "ok": true,
       "sourceId": "trends-rising-7d-horror-game",
       "sourceName": "Trends上涨 7天 · horror game",
-      "error": "Unexpected token '<', \"<html lang\"... is not valid JSON"
+      "total": 8,
+      "added": 3
     },
     {
       "ok": false,
@@ -142,9 +147,9 @@
   "seoVerified": 0,
   "seoErrors": 0,
   "fastModelVersion": 3,
-  "fastPassedCount": 399,
+  "fastPassedCount": 400,
   "fastWatchCount": 218,
-  "fastRejectedCount": 322,
+  "fastRejectedCount": 330,
   "youtubeEnabled": false,
   "youtubeConfigured": false,
   "youtubeVerified": 0,
@@ -156,9 +161,9 @@
   "risingDiscoveryRan": true,
   "seoModelVersion": 5,
   "trendModelVersion": 4,
-  "seoPassedCount": 815,
-  "trendEligibleCount": 325,
-  "trendPendingCount": 325,
+  "seoPassedCount": 824,
+  "trendEligibleCount": 326,
+  "trendPendingCount": 326,
   "trendValidatedCount": 275,
   "risingCount": 4,
   "globalRisingCount": 0,
@@ -166,9 +171,9 @@
     "independent": 0,
     "test-now": 0,
     "page": 2,
-    "watch": 501,
+    "watch": 508,
     "reject": 0,
-    "pending": 2497,
+    "pending": 2490,
     "error": 0
   },
   "trendProvider": "serpapi",
@@ -188,7 +193,7 @@
   },
   "apifyConfigured": false,
   "apifyAccountStatus": {
-    "checkedAt": "2026-12-03T13:20:13.569Z",
+    "checkedAt": "2026-12-04T08:23:04.725Z",
     "configured": false,
     "ok": false,
     "provider": "apify",
@@ -207,7 +212,7 @@
   "seoProvider": "duckduckgo-html",
   "seoProviderCounts": {
     "duckduckgo+autocomplete": 103,
-    "evidence-fallback": 599,
+    "evidence-fallback": 608,
     "serper+autocomplete": 247
   },
   "serperConfigured": false,
@@ -225,7 +230,7 @@
   "googleCseUsage": {
     "enabled": false,
     "configuredSlots": 0,
-    "day": "2026-12-03",
+    "day": "2026-12-04",
     "totalDayUsed": 0,
     "totalDailyLimit": 0,
     "slots": {},
@@ -237,16 +242,16 @@
   },
   "siteTypeModelVersion": 2,
   "siteTypeCounts": {
-    "online": 1782,
-    "wiki": 401,
-    "pending": 817
+    "online": 1767,
+    "wiki": 412,
+    "pending": 821
   },
   "wikiPrelaunchModelVersion": 2,
   "wikiPrelaunchCounts": {
     "priority": 0,
     "prepare": 1,
     "watch": 6,
-    "weak": 394
+    "weak": 405
   },
   "serperVerification": {
     "rushMode": true,
@@ -269,39 +274,39 @@
     "errors": 0,
     "quotaStopped": false,
     "verifiedNames": [],
-    "ranAt": "2026-12-03T13:20:33.523Z"
+    "ranAt": "2026-12-04T08:23:32.338Z"
   },
   "evidenceSeoFallback": {
     "enabled": true,
     "limit": 180,
-    "pendingCount": 2061,
+    "pendingCount": 2052,
     "eligibleCount": 9,
     "queueSize": 9,
     "verified": 9,
     "channelVerified": {
-      "online": 1,
-      "wiki": 8,
+      "online": 0,
+      "wiki": 9,
       "pending": 0
     },
     "fastRecalculated": {
-      "pass": 1,
-      "watch": 0,
-      "weak": 8,
+      "pass": 0,
+      "watch": 7,
+      "weak": 2,
       "reject": 0,
       "pending": 0
     },
     "verifiedNames": [
-      "every last grain",
-      "Book Nook",
-      "Roll for Order: Sort Every Set!",
-      "KILLDOZER SIMULATOR",
-      "SCRAPSCRAP",
-      "Figure Drawing Garden",
-      "CRYMELIGHT",
-      "Hela: of Mice & Magic",
-      "Clear the Snow"
+      "HUNGER",
+      "Waltz and Jam",
+      "Walk Hero",
+      "Colonials",
+      "Put Out The Sun",
+      "Apple Crumble",
+      "Blind Descent",
+      "Barotrauma - Home & Harbor Expansion",
+      "Keyframes"
     ],
-    "ranAt": "2026-12-03T13:20:34.081Z"
+    "ranAt": "2026-12-04T08:23:33.156Z"
   },
   "socialBuzzVerification": {
     "modelVersion": 3,
@@ -323,10 +328,10 @@
       "x": 0,
       "tiktok": 0
     },
-    "ranAt": "2026-12-03T13:20:34.945Z"
+    "ranAt": "2026-12-04T08:23:34.453Z"
   },
   "serpApiAccountStatus": {
-    "checkedAt": "2026-12-03T13:20:34.989Z",
+    "checkedAt": "2026-12-04T08:23:34.531Z",
     "accountApiConsumesSearchCredits": false,
     "configuredKeys": 0,
     "workingKeys": 0,
@@ -378,12 +383,12 @@
     "configuredSlots": 0,
     "month": "2026-12",
     "monthUsed": 0,
-    "day": "2026-12-03",
+    "day": "2026-12-04",
     "dayUsed": 0,
     "monthlyLimit": 0,
     "dailyLimit": 0,
     "accounts": {},
-    "updatedAt": "2026-12-03T13:20:35.059Z"
+    "updatedAt": "2026-12-04T08:23:34.632Z"
   },
   "serpApiQuotaFill": {
     "configuredSlots": 0
@@ -437,15 +442,15 @@
     },
     "pendingByChannel": {
       "online": 372,
-      "wiki": 162
+      "wiki": 170
     },
     "pendingByTier": {
       "strong": 273,
-      "secondary": 150,
-      "strategic": 111
+      "secondary": 157,
+      "strategic": 112
     },
     "verifiedNames": [],
     "errorNames": [],
-    "ranAt": "2026-12-03T13:20:35.487Z"
+    "ranAt": "2026-12-04T08:23:35.276Z"
   }
 }
