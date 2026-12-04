@@ -1,93 +1,91 @@
 {
-  "scannedAt": "2026-12-04T08:23:05.752Z",
+  "scannedAt": "2026-12-04T17:25:39.664Z",
   "targetMarket": "US_GLOBAL",
   "primaryMarket": "US",
   "referenceMarket": "WORLDWIDE",
-  "totalAdded": 320,
+  "totalAdded": 141,
   "sources": [
     {
       "ok": true,
       "sourceId": "itch-newest-web",
       "sourceName": "itch.io 最新网页游戏",
       "total": 36,
-      "added": 36
+      "added": 35
     },
     {
       "ok": true,
       "sourceId": "itch-new-popular-web",
       "sourceName": "itch.io New & Popular",
       "total": 36,
-      "added": 15
+      "added": 8
     },
     {
       "ok": true,
       "sourceId": "itch-new-feed",
       "sourceName": "itch.io New Feed",
       "total": 36,
-      "added": 36
+      "added": 35
     },
     {
       "ok": true,
       "sourceId": "itch-featured-feed",
       "sourceName": "itch.io Featured Feed",
       "total": 10,
-      "added": 1
+      "added": 0
     },
     {
       "ok": true,
       "sourceId": "steam-top-wishlist",
       "sourceName": "Steam Top Wishlists",
       "total": 50,
-      "added": 34
+      "added": 2
     },
     {
-      "ok": true,
+      "ok": false,
       "sourceId": "steam-popular-new",
       "sourceName": "Steam 热门新发行",
-      "total": 50,
-      "added": 50
+      "error": "远程站点返回 403"
     },
     {
-      "ok": true,
+      "ok": false,
       "sourceId": "steam-latest-indie",
       "sourceName": "Steam 最新独立游戏",
-      "total": 50,
-      "added": 48
+      "error": "远程站点返回 403"
     },
     {
       "ok": true,
       "sourceId": "newgrounds-daily-top",
       "sourceName": "Newgrounds Daily Top Five",
       "total": 5,
-      "added": 5
+      "added": 0
     },
     {
       "ok": true,
       "sourceId": "newgrounds-latest",
       "sourceName": "Newgrounds 最新通过作品",
       "total": 12,
-      "added": 12
+      "added": 11
     },
     {
       "ok": true,
       "sourceId": "crazygames-new",
       "sourceName": "CrazyGames 新游戏",
       "total": 70,
-      "added": 10
+      "added": 0
     },
     {
       "ok": true,
       "sourceId": "poki-new",
       "sourceName": "Poki 新游戏",
       "total": 140,
-      "added": 2
+      "added": 0
     },
     {
       "ok": true,
       "sourceId": "y8-new",
       "sourceName": "Y8 新游戏",
       "total": 72,
-      "added": 47
+      "added": 40
     },
     {
       "ok": false,
@@ -100,48 +98,45 @@
       "sourceId": "lagged-new",
       "sourceName": "Lagged 新游戏",
       "total": 82,
-      "added": 0
+      "added": 1
     },
     {
-      "ok": true,
+      "ok": false,
       "sourceId": "trends-rising-7d-itch-io",
       "sourceName": "Trends上涨 7天 · itch io",
-      "total": 7,
-      "added": 6
+      "error": "Unexpected token '<', \"<html lang\"... is not valid JSON"
     },
     {
       "ok": true,
       "sourceId": "trends-rising-30d-itch-io",
       "sourceName": "Trends上涨 30天 · itch io",
-      "total": 12,
-      "added": 3
-    },
-    {
-      "ok": true,
-      "sourceId": "trends-rising-7d-indie-game",
-      "sourceName": "Trends上涨 7天 · indie game",
-      "total": 5,
-      "added": 5
-    },
-    {
-      "ok": true,
-      "sourceId": "trends-rising-30d-indie-game",
-      "sourceName": "Trends上涨 30天 · indie game",
-      "total": 18,
-      "added": 7
-    },
-    {
-      "ok": true,
-      "sourceId": "trends-rising-7d-horror-game",
-      "sourceName": "Trends上涨 7天 · horror game",
-      "total": 8,
-      "added": 3
+      "total": 14,
+      "added": 6
     },
     {
       "ok": false,
+      "sourceId": "trends-rising-7d-indie-game",
+      "sourceName": "Trends上涨 7天 · indie game",
+      "error": "Unexpected token '<', \"<html lang\"... is not valid JSON"
+    },
+    {
+      "ok": false,
+      "sourceId": "trends-rising-30d-indie-game",
+      "sourceName": "Trends上涨 30天 · indie game",
+      "error": "Unexpected token '<', \"<html lang\"... is not valid JSON"
+    },
+    {
+      "ok": false,
+      "sourceId": "trends-rising-7d-horror-game",
+      "sourceName": "Trends上涨 7天 · horror game",
+      "error": "Unexpected token '<', \"<html lang\"... is not valid JSON"
+    },
+    {
+      "ok": true,
       "sourceId": "trends-rising-30d-horror-game",
       "sourceName": "Trends上涨 30天 · horror game",
-      "error": "Unexpected token '<', \"<html lang\"... is not valid JSON"
+      "total": 11,
+      "added": 3
     }
   ],
   "seoVerified": 0,
@@ -149,7 +144,7 @@
   "fastModelVersion": 3,
   "fastPassedCount": 400,
   "fastWatchCount": 218,
-  "fastRejectedCount": 330,
+  "fastRejectedCount": 339,
   "youtubeEnabled": false,
   "youtubeConfigured": false,
   "youtubeVerified": 0,
@@ -161,7 +156,7 @@
   "risingDiscoveryRan": true,
   "seoModelVersion": 5,
   "trendModelVersion": 4,
-  "seoPassedCount": 824,
+  "seoPassedCount": 833,
   "trendEligibleCount": 326,
   "trendPendingCount": 326,
   "trendValidatedCount": 275,
@@ -171,9 +166,9 @@
     "independent": 0,
     "test-now": 0,
     "page": 2,
-    "watch": 508,
+    "watch": 501,
     "reject": 0,
-    "pending": 2490,
+    "pending": 2497,
     "error": 0
   },
   "trendProvider": "serpapi",
@@ -193,7 +188,7 @@
   },
   "apifyConfigured": false,
   "apifyAccountStatus": {
-    "checkedAt": "2026-12-04T08:23:04.725Z",
+    "checkedAt": "2026-12-04T17:25:38.493Z",
     "configured": false,
     "ok": false,
     "provider": "apify",
@@ -274,39 +269,29 @@
     "errors": 0,
     "quotaStopped": false,
     "verifiedNames": [],
-    "ranAt": "2026-12-04T08:23:32.338Z"
+    "ranAt": "2026-12-04T17:26:04.441Z"
   },
   "evidenceSeoFallback": {
     "enabled": true,
     "limit": 180,
-    "pendingCount": 2052,
-    "eligibleCount": 9,
-    "queueSize": 9,
-    "verified": 9,
+    "pendingCount": 2043,
+    "eligibleCount": 0,
+    "queueSize": 0,
+    "verified": 0,
     "channelVerified": {
       "online": 0,
-      "wiki": 9,
+      "wiki": 0,
       "pending": 0
     },
     "fastRecalculated": {
       "pass": 0,
-      "watch": 7,
-      "weak": 2,
+      "watch": 0,
+      "weak": 0,
       "reject": 0,
       "pending": 0
     },
-    "verifiedNames": [
-      "HUNGER",
-      "Waltz and Jam",
-      "Walk Hero",
-      "Colonials",
-      "Put Out The Sun",
-      "Apple Crumble",
-      "Blind Descent",
-      "Barotrauma - Home & Harbor Expansion",
-      "Keyframes"
-    ],
-    "ranAt": "2026-12-04T08:23:33.156Z"
+    "verifiedNames": [],
+    "ranAt": "2026-12-04T17:26:05.028Z"
   },
   "socialBuzzVerification": {
     "modelVersion": 3,
@@ -328,10 +313,10 @@
       "x": 0,
       "tiktok": 0
     },
-    "ranAt": "2026-12-04T08:23:34.453Z"
+    "ranAt": "2026-12-04T17:26:05.953Z"
   },
   "serpApiAccountStatus": {
-    "checkedAt": "2026-12-04T08:23:34.531Z",
+    "checkedAt": "2026-12-04T17:26:06.000Z",
     "accountApiConsumesSearchCredits": false,
     "configuredKeys": 0,
     "workingKeys": 0,
@@ -388,7 +373,7 @@
     "monthlyLimit": 0,
     "dailyLimit": 0,
     "accounts": {},
-    "updatedAt": "2026-12-04T08:23:34.632Z"
+    "updatedAt": "2026-12-04T17:26:06.078Z"
   },
   "serpApiQuotaFill": {
     "configuredSlots": 0
@@ -446,11 +431,11 @@
     },
     "pendingByTier": {
       "strong": 273,
-      "secondary": 157,
-      "strategic": 112
+      "secondary": 150,
+      "strategic": 119
     },
     "verifiedNames": [],
     "errorNames": [],
-    "ranAt": "2026-12-04T08:23:35.276Z"
+    "ranAt": "2026-12-04T17:26:06.540Z"
   }
 }
