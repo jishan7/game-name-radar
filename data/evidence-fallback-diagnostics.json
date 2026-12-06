@@ -1,43 +1,43 @@
 {
-  "generatedAt": "2026-12-06T13:26:24.182Z",
+  "generatedAt": "2026-12-06T21:29:50.398Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2023,
+  "pendingSeo": 2021,
   "channelCounts": {
-    "pending": 731,
-    "online": 1285,
-    "wiki": 7
+    "pending": 732,
+    "online": 1283,
+    "wiki": 6
   },
   "fastClassCounts": {
-    "pending:pending": 731,
-    "online:pending": 1285,
-    "wiki:pending": 7
+    "pending:pending": 732,
+    "online:pending": 1283,
+    "wiki:pending": 6
   },
   "strategicCounts": {
-    "pending:0": 728,
+    "pending:0": 729,
     "online:3": 8,
     "wiki:0": 4,
     "online:2": 622,
-    "online:1": 655,
+    "online:1": 653,
     "wiki:2": 1,
-    "wiki:1": 2,
+    "wiki:1": 1,
     "pending:1": 3
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1237
+      "count": 1235
     },
     {
       "id": "itch-newest-web",
-      "count": 1220
+      "count": 1218
     },
     {
       "id": "itch-new-feed",
-      "count": 1166
+      "count": 1164
     },
     {
       "id": "trends-rising-7d",
-      "count": 626
+      "count": 627
     },
     {
       "id": "itch-new-popular-web",
@@ -61,7 +61,7 @@
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 223
+      "count": 224
     },
     {
       "id": "trends-rising-30d-indie-game",
@@ -109,7 +109,7 @@
     },
     {
       "id": "steam-popular-new",
-      "count": 13
+      "count": 12
     },
     {
       "id": "y8-new",
@@ -398,25 +398,6 @@
         "itch-new",
         "itch-newest-web",
         "steam-popular-new"
-      ]
-    },
-    {
-      "name": "The Evertree Must Live",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 17,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 5,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
       ]
     },
     {
@@ -774,6 +755,25 @@
         "itch-popular",
         "steam-latest-indie",
         "steam-new"
+      ]
+    },
+    {
+      "name": "The Evertree Must Live",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
       ]
     },
     {
