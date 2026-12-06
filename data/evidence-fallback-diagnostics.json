@@ -1,62 +1,62 @@
 {
-  "generatedAt": "2026-12-05T22:51:04.757Z",
+  "generatedAt": "2026-12-06T03:55:32.119Z",
   "totalCandidates": 3000,
   "pendingSeo": 2025,
   "channelCounts": {
-    "pending": 726,
+    "pending": 729,
     "online": 1289,
-    "wiki": 10
+    "wiki": 7
   },
   "fastClassCounts": {
-    "pending:pending": 726,
+    "pending:pending": 729,
     "online:pending": 1289,
-    "wiki:pending": 10
+    "wiki:pending": 7
   },
   "strategicCounts": {
-    "pending:0": 723,
+    "pending:0": 726,
     "online:3": 8,
     "wiki:0": 4,
-    "online:2": 622,
-    "online:1": 659,
-    "wiki:1": 6,
+    "online:2": 623,
+    "online:1": 658,
+    "wiki:1": 3,
     "pending:1": 3
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1241
+      "count": 1240
     },
     {
       "id": "itch-newest-web",
-      "count": 1224
+      "count": 1223
     },
     {
       "id": "itch-new-feed",
-      "count": 1170
+      "count": 1169
     },
     {
       "id": "trends-rising-7d",
-      "count": 622
+      "count": 625
     },
     {
       "id": "itch-new-popular-web",
-      "count": 612
+      "count": 613
     },
     {
       "id": "itch-popular",
-      "count": 612
+      "count": 613
     },
     {
       "id": "trends-rising-30d",
-      "count": 471
+      "count": 474
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 294
+      "count": 297
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 255
+      "count": 259
     },
     {
       "id": "trends-rising-7d-indie-game",
@@ -72,7 +72,7 @@
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 100
+      "count": 101
     },
     {
       "id": "steam-latest-indie",
@@ -84,11 +84,11 @@
     },
     {
       "id": "newgrounds-latest",
-      "count": 30
+      "count": 31
     },
     {
       "id": "newgrounds-new",
-      "count": 30
+      "count": 31
     },
     {
       "id": "newgrounds-daily-top",
@@ -108,7 +108,7 @@
     },
     {
       "id": "steam-popular-new",
-      "count": 16
+      "count": 13
     },
     {
       "id": "y8-new",
