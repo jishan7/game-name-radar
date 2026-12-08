@@ -1,55 +1,55 @@
 {
-  "generatedAt": "2026-12-08T03:00:17.696Z",
+  "generatedAt": "2026-12-08T14:20:49.388Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2018,
+  "pendingSeo": 2015,
   "channelCounts": {
-    "pending": 732,
-    "online": 1273,
-    "wiki": 13
+    "pending": 733,
+    "online": 1267,
+    "wiki": 15
   },
   "fastClassCounts": {
-    "pending:pending": 732,
-    "online:pending": 1273,
-    "wiki:pending": 13
+    "pending:pending": 733,
+    "online:pending": 1267,
+    "wiki:pending": 15
   },
   "strategicCounts": {
-    "pending:0": 730,
+    "pending:0": 731,
     "online:3": 8,
     "wiki:0": 4,
-    "online:2": 624,
-    "online:1": 641,
-    "wiki:1": 8,
-    "pending:1": 2,
-    "wiki:2": 1
+    "online:2": 626,
+    "online:1": 633,
+    "wiki:2": 2,
+    "wiki:1": 9,
+    "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1223
+      "count": 1217
     },
     {
       "id": "itch-newest-web",
-      "count": 1206
+      "count": 1200
     },
     {
       "id": "itch-new-feed",
-      "count": 1152
+      "count": 1146
     },
     {
       "id": "trends-rising-7d",
-      "count": 630
+      "count": 629
     },
     {
       "id": "itch-new-popular-web",
-      "count": 613
+      "count": 615
     },
     {
       "id": "itch-popular",
-      "count": 613
+      "count": 615
     },
     {
       "id": "trends-rising-30d",
-      "count": 477
+      "count": 479
     },
     {
       "id": "trends-rising-7d-horror-game",
@@ -57,11 +57,11 @@
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 261
+      "count": 263
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 226
+      "count": 225
     },
     {
       "id": "trends-rising-30d-indie-game",
@@ -77,11 +77,11 @@
     },
     {
       "id": "steam-latest-indie",
-      "count": 44
+      "count": 45
     },
     {
       "id": "steam-new",
-      "count": 44
+      "count": 45
     },
     {
       "id": "newgrounds-latest",
@@ -109,11 +109,11 @@
     },
     {
       "id": "steam-popular-new",
-      "count": 19
+      "count": 21
     },
     {
       "id": "y8-new",
-      "count": 6
+      "count": 7
     },
     {
       "id": "steam-top-wishlist",
@@ -129,7 +129,7 @@
     },
     {
       "id": "crazygames-new",
-      "count": 2
+      "count": 1
     }
   ],
   "samples": [
@@ -398,6 +398,25 @@
         "itch-new",
         "itch-newest-web",
         "steam-popular-new"
+      ]
+    },
+    {
+      "name": "Backyard To Mars",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 17,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 6,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
       ]
     },
     {
@@ -1114,25 +1133,6 @@
         "itch-popular",
         "itch-featured-feed",
         "itch-featured"
-      ]
-    },
-    {
-      "name": "brainfrog",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 5,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
       ]
     }
   ]
