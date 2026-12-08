@@ -1,42 +1,43 @@
 {
-  "generatedAt": "2026-12-07T13:16:28.972Z",
+  "generatedAt": "2026-12-08T03:00:17.696Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2019,
+  "pendingSeo": 2018,
   "channelCounts": {
     "pending": 732,
-    "online": 1282,
-    "wiki": 5
+    "online": 1273,
+    "wiki": 13
   },
   "fastClassCounts": {
     "pending:pending": 732,
-    "online:pending": 1282,
-    "wiki:pending": 5
+    "online:pending": 1273,
+    "wiki:pending": 13
   },
   "strategicCounts": {
     "pending:0": 730,
     "online:3": 8,
     "wiki:0": 4,
     "online:2": 624,
-    "online:1": 650,
-    "wiki:1": 1,
-    "pending:1": 2
+    "online:1": 641,
+    "wiki:1": 8,
+    "pending:1": 2,
+    "wiki:2": 1
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1232
+      "count": 1223
     },
     {
       "id": "itch-newest-web",
-      "count": 1215
+      "count": 1206
     },
     {
       "id": "itch-new-feed",
-      "count": 1161
+      "count": 1152
     },
     {
       "id": "trends-rising-7d",
-      "count": 629
+      "count": 630
     },
     {
       "id": "itch-new-popular-web",
@@ -48,7 +49,7 @@
     },
     {
       "id": "trends-rising-30d",
-      "count": 476
+      "count": 477
     },
     {
       "id": "trends-rising-7d-horror-game",
@@ -56,11 +57,11 @@
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 260
+      "count": 261
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 225
+      "count": 226
     },
     {
       "id": "trends-rising-30d-indie-game",
@@ -76,11 +77,11 @@
     },
     {
       "id": "steam-latest-indie",
-      "count": 43
+      "count": 44
     },
     {
       "id": "steam-new",
-      "count": 43
+      "count": 44
     },
     {
       "id": "newgrounds-latest",
@@ -108,11 +109,11 @@
     },
     {
       "id": "steam-popular-new",
-      "count": 11
+      "count": 19
     },
     {
       "id": "y8-new",
-      "count": 7
+      "count": 6
     },
     {
       "id": "steam-top-wishlist",
@@ -128,7 +129,7 @@
     },
     {
       "id": "crazygames-new",
-      "count": 1
+      "count": 2
     }
   ],
   "samples": [
