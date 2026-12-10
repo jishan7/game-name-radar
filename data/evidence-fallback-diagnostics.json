@@ -1,38 +1,39 @@
 {
-  "generatedAt": "2026-12-09T12:44:26.047Z",
+  "generatedAt": "2026-12-10T03:41:37.662Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2002,
+  "pendingSeo": 1997,
   "channelCounts": {
     "pending": 734,
-    "online": 1254,
-    "wiki": 14
+    "online": 1248,
+    "wiki": 15
   },
   "fastClassCounts": {
     "pending:pending": 734,
-    "online:pending": 1254,
-    "wiki:pending": 14
+    "online:pending": 1248,
+    "wiki:pending": 15
   },
   "strategicCounts": {
     "pending:0": 732,
     "online:3": 8,
     "wiki:0": 4,
     "online:2": 625,
-    "online:1": 621,
+    "online:1": 615,
+    "wiki:2": 1,
     "wiki:1": 10,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1205
+      "count": 1199
     },
     {
       "id": "itch-newest-web",
-      "count": 1188
+      "count": 1182
     },
     {
       "id": "itch-new-feed",
-      "count": 1134
+      "count": 1128
     },
     {
       "id": "trends-rising-7d",
@@ -48,7 +49,7 @@
     },
     {
       "id": "trends-rising-30d",
-      "count": 478
+      "count": 479
     },
     {
       "id": "trends-rising-7d-horror-game",
@@ -56,7 +57,7 @@
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 263
+      "count": 264
     },
     {
       "id": "trends-rising-7d-indie-game",
@@ -76,11 +77,11 @@
     },
     {
       "id": "steam-latest-indie",
-      "count": 43
+      "count": 44
     },
     {
       "id": "steam-new",
-      "count": 43
+      "count": 44
     },
     {
       "id": "newgrounds-latest",
@@ -108,7 +109,7 @@
     },
     {
       "id": "steam-popular-new",
-      "count": 20
+      "count": 21
     },
     {
       "id": "y8-new",
@@ -408,6 +409,25 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 6,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
+      ]
+    },
+    {
+      "name": "orbital",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 17,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [
@@ -1114,24 +1134,6 @@
         "itch-new-feed",
         "itch-new-popular-web",
         "itch-popular"
-      ]
-    },
-    {
-      "name": "Sleigh the Spire 🎄🎁",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 6,
-      "strategicCount": 2,
-      "sourceCount": 4,
-      "sourceIds": [
-        "itch-new-popular-web",
-        "itch-popular",
-        "itch-featured-feed",
-        "itch-featured"
       ]
     }
   ]
