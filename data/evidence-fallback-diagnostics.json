@@ -1,42 +1,42 @@
 {
-  "generatedAt": "2026-12-10T18:56:42.057Z",
+  "generatedAt": "2026-12-11T09:42:22.541Z",
   "totalCandidates": 3000,
-  "pendingSeo": 1995,
+  "pendingSeo": 1989,
   "channelCounts": {
-    "pending": 738,
-    "online": 1238,
-    "wiki": 19
+    "pending": 769,
+    "online": 1200,
+    "wiki": 20
   },
   "fastClassCounts": {
-    "pending:pending": 738,
-    "online:pending": 1238,
-    "wiki:pending": 19
+    "pending:pending": 769,
+    "online:pending": 1200,
+    "wiki:pending": 20
   },
   "strategicCounts": {
-    "pending:0": 736,
-    "online:3": 8,
+    "pending:0": 767,
+    "online:3": 10,
     "wiki:0": 4,
-    "online:2": 625,
-    "online:1": 605,
-    "wiki:1": 15,
+    "online:2": 623,
+    "online:1": 567,
+    "wiki:1": 16,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1189
+      "count": 1151
     },
     {
       "id": "itch-newest-web",
-      "count": 1172
+      "count": 1134
     },
     {
       "id": "itch-new-feed",
-      "count": 1118
+      "count": 1080
     },
     {
       "id": "trends-rising-7d",
-      "count": 634
+      "count": 662
     },
     {
       "id": "itch-new-popular-web",
@@ -48,23 +48,23 @@
     },
     {
       "id": "trends-rising-30d",
-      "count": 480
+      "count": 493
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 303
+      "count": 317
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 265
+      "count": 267
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 226
+      "count": 241
     },
     {
       "id": "trends-rising-30d-indie-game",
-      "count": 130
+      "count": 141
     },
     {
       "id": "trends-rising-7d-itch-io",
@@ -100,15 +100,15 @@
     },
     {
       "id": "steam-popular-new",
-      "count": 25
+      "count": 26
     },
     {
       "id": "itch-featured-feed",
-      "count": 23
+      "count": 24
     },
     {
       "id": "itch-featured",
-      "count": 23
+      "count": 24
     },
     {
       "id": "y8-new",
@@ -128,10 +128,30 @@
     },
     {
       "id": "crazygames-new",
-      "count": 1
+      "count": 2
     }
   ],
   "samples": [
+    {
+      "name": "Fishing Empire",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 18,
+      "platforms": 2,
+      "browserPlayable": true,
+      "nameRisk": 9,
+      "strategicCount": 3,
+      "sourceCount": 6,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular",
+        "crazygames-new"
+      ]
+    },
     {
       "name": "[FULL] DECOGEAR DIMENSIONS",
       "channel": "online",
@@ -150,6 +170,27 @@
         "itch-featured",
         "itch-new-popular-web",
         "itch-popular"
+      ]
+    },
+    {
+      "name": "Midas Crutch",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 20,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 3,
+      "sourceCount": 7,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular",
+        "itch-featured-feed",
+        "itch-featured"
       ]
     },
     {
@@ -298,6 +339,29 @@
       ]
     },
     {
+      "name": "orbital",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 20,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 2,
+      "sourceCount": 9,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular",
+        "trends-rising-7d-indie-game",
+        "trends-rising-7d",
+        "trends-rising-30d-indie-game",
+        "trends-rising-30d"
+      ]
+    },
+    {
       "name": "A Thousand Cloys",
       "channel": "online",
       "fastClass": "pending",
@@ -397,25 +461,6 @@
         "itch-new",
         "itch-newest-web",
         "steam-popular-new"
-      ]
-    },
-    {
-      "name": "orbital",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 17,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 5,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
       ]
     },
     {
@@ -985,25 +1030,6 @@
       ]
     },
     {
-      "name": "Fishing Empire",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 9,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
       "name": "Idle Drop Merge",
       "channel": "online",
       "fastClass": "pending",
@@ -1106,25 +1132,6 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 0,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "dress up fangame",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 12,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [
