@@ -1,16 +1,16 @@
 {
-  "scannedAt": "2026-12-17T20:33:01.995Z",
+  "scannedAt": "2026-12-17T23:53:07.245Z",
   "targetMarket": "US_GLOBAL",
   "primaryMarket": "US",
   "referenceMarket": "WORLDWIDE",
-  "totalAdded": 224,
+  "totalAdded": 237,
   "sources": [
     {
       "ok": true,
       "sourceId": "itch-newest-web",
       "sourceName": "itch.io 最新网页游戏",
       "total": 36,
-      "added": 36
+      "added": 35
     },
     {
       "ok": false,
@@ -19,23 +19,25 @@
       "error": "远程站点返回 429"
     },
     {
-      "ok": false,
+      "ok": true,
       "sourceId": "itch-new-feed",
       "sourceName": "itch.io New Feed",
-      "error": "远程站点返回 429"
+      "total": 36,
+      "added": 36
     },
     {
-      "ok": false,
+      "ok": true,
       "sourceId": "itch-featured-feed",
       "sourceName": "itch.io Featured Feed",
-      "error": "远程站点返回 429"
+      "total": 10,
+      "added": 0
     },
     {
       "ok": true,
       "sourceId": "steam-top-wishlist",
       "sourceName": "Steam Top Wishlists",
       "total": 50,
-      "added": 2
+      "added": 0
     },
     {
       "ok": true,
@@ -63,7 +65,7 @@
       "sourceId": "newgrounds-latest",
       "sourceName": "Newgrounds 最新通过作品",
       "total": 12,
-      "added": 9
+      "added": 1
     },
     {
       "ok": true,
@@ -84,7 +86,7 @@
       "sourceId": "y8-new",
       "sourceName": "Y8 新游戏",
       "total": 72,
-      "added": 35
+      "added": 32
     },
     {
       "ok": false,
@@ -103,43 +105,43 @@
       "ok": true,
       "sourceId": "trends-rising-7d-itch-io",
       "sourceName": "Trends上涨 7天 · itch io",
-      "total": 10,
-      "added": 3
+      "total": 11,
+      "added": 4
     },
     {
       "ok": true,
       "sourceId": "trends-rising-30d-itch-io",
       "sourceName": "Trends上涨 30天 · itch io",
-      "total": 16,
-      "added": 5
+      "total": 15,
+      "added": 4
     },
     {
       "ok": true,
       "sourceId": "trends-rising-7d-indie-game",
       "sourceName": "Trends上涨 7天 · indie game",
-      "total": 17,
-      "added": 12
+      "total": 16,
+      "added": 11
     },
     {
       "ok": true,
       "sourceId": "trends-rising-30d-indie-game",
       "sourceName": "Trends上涨 30天 · indie game",
       "total": 20,
-      "added": 9
+      "added": 10
     },
     {
       "ok": true,
       "sourceId": "trends-rising-7d-horror-game",
       "sourceName": "Trends上涨 7天 · horror game",
-      "total": 10,
-      "added": 7
+      "total": 7,
+      "added": 1
     },
     {
       "ok": true,
       "sourceId": "trends-rising-30d-horror-game",
       "sourceName": "Trends上涨 30天 · horror game",
-      "total": 13,
-      "added": 6
+      "total": 9,
+      "added": 3
     }
   ],
   "seoVerified": 0,
@@ -147,7 +149,7 @@
   "fastModelVersion": 3,
   "fastPassedCount": 418,
   "fastWatchCount": 220,
-  "fastRejectedCount": 407,
+  "fastRejectedCount": 408,
   "youtubeEnabled": false,
   "youtubeConfigured": false,
   "youtubeVerified": 0,
@@ -159,7 +161,7 @@
   "risingDiscoveryRan": true,
   "seoModelVersion": 5,
   "trendModelVersion": 4,
-  "seoPassedCount": 921,
+  "seoPassedCount": 922,
   "trendEligibleCount": 341,
   "trendPendingCount": 341,
   "trendValidatedCount": 275,
@@ -191,7 +193,7 @@
   },
   "apifyConfigured": false,
   "apifyAccountStatus": {
-    "checkedAt": "2026-12-17T20:33:01.244Z",
+    "checkedAt": "2026-12-17T23:53:06.229Z",
     "configured": false,
     "ok": false,
     "provider": "apify",
@@ -210,7 +212,7 @@
   "seoProvider": "duckduckgo-html",
   "seoProviderCounts": {
     "duckduckgo+autocomplete": 103,
-    "evidence-fallback": 697,
+    "evidence-fallback": 698,
     "serper+autocomplete": 247
   },
   "serperConfigured": false,
@@ -240,9 +242,9 @@
   },
   "siteTypeModelVersion": 2,
   "siteTypeCounts": {
-    "online": 1619,
+    "online": 1621,
     "wiki": 476,
-    "pending": 905
+    "pending": 903
   },
   "wikiPrelaunchModelVersion": 2,
   "wikiPrelaunchCounts": {
@@ -262,7 +264,7 @@
     "limit": 90,
     "onlineLimit": 63,
     "wikiLimit": 27,
-    "queueSize": 84,
+    "queueSize": 83,
     "verified": 0,
     "verifiedByChannel": {
       "online": 0,
@@ -272,12 +274,12 @@
     "errors": 0,
     "quotaStopped": false,
     "verifiedNames": [],
-    "ranAt": "2026-12-17T20:33:32.668Z"
+    "ranAt": "2026-12-17T23:53:27.994Z"
   },
   "evidenceSeoFallback": {
     "enabled": true,
     "limit": 180,
-    "pendingCount": 1955,
+    "pendingCount": 1954,
     "eligibleCount": 1,
     "queueSize": 1,
     "verified": 1,
@@ -294,9 +296,9 @@
       "pending": 0
     },
     "verifiedNames": [
-      "PBA Pro Bowling 2027"
+      "Did You See That?"
     ],
-    "ranAt": "2026-12-17T20:33:33.219Z"
+    "ranAt": "2026-12-17T23:53:28.683Z"
   },
   "socialBuzzVerification": {
     "modelVersion": 3,
@@ -318,10 +320,10 @@
       "x": 0,
       "tiktok": 0
     },
-    "ranAt": "2026-12-17T20:33:34.074Z"
+    "ranAt": "2026-12-17T23:53:29.804Z"
   },
   "serpApiAccountStatus": {
-    "checkedAt": "2026-12-17T20:33:34.132Z",
+    "checkedAt": "2026-12-17T23:53:29.870Z",
     "accountApiConsumesSearchCredits": false,
     "configuredKeys": 0,
     "workingKeys": 0,
@@ -378,7 +380,7 @@
     "monthlyLimit": 0,
     "dailyLimit": 0,
     "accounts": {},
-    "updatedAt": "2026-12-17T20:33:34.233Z"
+    "updatedAt": "2026-12-17T23:53:29.987Z"
   },
   "serpApiQuotaFill": {
     "configuredSlots": 0
@@ -432,15 +434,15 @@
     },
     "pendingByChannel": {
       "online": 385,
-      "wiki": 178
+      "wiki": 179
     },
     "pendingByTier": {
       "strong": 289,
       "secondary": 155,
-      "strategic": 119
+      "strategic": 120
     },
     "verifiedNames": [],
     "errorNames": [],
-    "ranAt": "2026-12-17T20:33:34.646Z"
+    "ranAt": "2026-12-17T23:53:30.524Z"
   }
 }
