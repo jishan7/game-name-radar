@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-17T23:53:28.227Z",
+  "generatedAt": "2026-12-18T05:16:54.676Z",
   "totalCandidates": 3000,
-  "pendingSeo": 1954,
+  "pendingSeo": 1953,
   "channelCounts": {
     "pending": 804,
-    "wiki": 7,
+    "wiki": 6,
     "online": 1143
   },
   "fastClassCounts": {
     "pending:pending": 804,
-    "wiki:pending": 7,
+    "wiki:pending": 6,
     "online:pending": 1143
   },
   "strategicCounts": {
@@ -18,7 +18,7 @@
     "online:3": 9,
     "online:2": 622,
     "online:1": 512,
-    "wiki:1": 2,
+    "wiki:1": 1,
     "pending:1": 2
   },
   "topSources": [
@@ -108,7 +108,7 @@
     },
     {
       "id": "steam-popular-new",
-      "count": 12
+      "count": 11
     },
     {
       "id": "steam-top-wishlist",
