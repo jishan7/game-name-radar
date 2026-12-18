@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T05:16:54.676Z",
+  "generatedAt": "2026-12-18T11:23:29.214Z",
   "totalCandidates": 3000,
   "pendingSeo": 1953,
   "channelCounts": {
@@ -16,8 +16,8 @@
     "pending:0": 802,
     "wiki:0": 5,
     "online:3": 9,
-    "online:2": 622,
-    "online:1": 512,
+    "online:2": 623,
+    "online:1": 511,
     "wiki:1": 1,
     "pending:1": 2
   },
@@ -128,7 +128,7 @@
     },
     {
       "id": "crazygames-new",
-      "count": 1
+      "count": 2
     }
   ],
   "samples": [
