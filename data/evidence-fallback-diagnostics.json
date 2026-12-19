@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-19T15:53:42.020Z",
+  "generatedAt": "2026-12-19T19:49:31.242Z",
   "totalCandidates": 3000,
-  "pendingSeo": 1949,
+  "pendingSeo": 1948,
   "channelCounts": {
     "pending": 810,
     "wiki": 7,
-    "online": 1132
+    "online": 1131
   },
   "fastClassCounts": {
     "pending:pending": 810,
     "wiki:pending": 7,
-    "online:pending": 1132
+    "online:pending": 1131
   },
   "strategicCounts": {
     "pending:0": 808,
     "wiki:0": 5,
     "online:3": 9,
-    "online:2": 623,
+    "online:2": 622,
     "online:1": 500,
     "wiki:1": 2,
     "pending:1": 2
@@ -24,19 +24,19 @@
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1084
+      "count": 1083
     },
     {
       "id": "itch-newest-web",
-      "count": 1066
+      "count": 1065
     },
     {
       "id": "itch-new-feed",
-      "count": 1014
+      "count": 1012
     },
     {
       "id": "trends-rising-7d",
-      "count": 706
+      "count": 707
     },
     {
       "id": "itch-new-popular-web",
@@ -68,7 +68,7 @@
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 135
+      "count": 136
     },
     {
       "id": "trends-rising-30d-itch-io",
@@ -84,11 +84,11 @@
     },
     {
       "id": "newgrounds-latest",
-      "count": 31
+      "count": 30
     },
     {
       "id": "newgrounds-new",
-      "count": 31
+      "count": 30
     },
     {
       "id": "newgrounds-daily-top",
