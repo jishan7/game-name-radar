@@ -1,30 +1,30 @@
 {
-  "scannedAt": "2026-12-19T11:00:12.310Z",
+  "scannedAt": "2026-12-19T15:53:19.291Z",
   "targetMarket": "US_GLOBAL",
   "primaryMarket": "US",
   "referenceMarket": "WORLDWIDE",
-  "totalAdded": 274,
+  "totalAdded": 272,
   "sources": [
     {
       "ok": true,
       "sourceId": "itch-newest-web",
       "sourceName": "itch.io 最新网页游戏",
       "total": 36,
-      "added": 33
+      "added": 34
     },
     {
       "ok": true,
       "sourceId": "itch-new-popular-web",
       "sourceName": "itch.io New & Popular",
       "total": 36,
-      "added": 13
+      "added": 3
     },
     {
       "ok": true,
       "sourceId": "itch-new-feed",
       "sourceName": "itch.io New Feed",
       "total": 36,
-      "added": 34
+      "added": 35
     },
     {
       "ok": false,
@@ -37,14 +37,14 @@
       "sourceId": "steam-top-wishlist",
       "sourceName": "Steam Top Wishlists",
       "total": 50,
-      "added": 4
+      "added": 6
     },
     {
       "ok": true,
       "sourceId": "steam-popular-new",
       "sourceName": "Steam 热门新发行",
       "total": 50,
-      "added": 47
+      "added": 46
     },
     {
       "ok": true,
@@ -65,28 +65,28 @@
       "sourceId": "newgrounds-latest",
       "sourceName": "Newgrounds 最新通过作品",
       "total": 12,
-      "added": 11
+      "added": 8
     },
     {
       "ok": true,
       "sourceId": "crazygames-new",
       "sourceName": "CrazyGames 新游戏",
       "total": 70,
-      "added": 19
+      "added": 0
     },
     {
       "ok": true,
       "sourceId": "poki-new",
       "sourceName": "Poki 新游戏",
       "total": 140,
-      "added": 2
+      "added": 0
     },
     {
       "ok": true,
       "sourceId": "y8-new",
       "sourceName": "Y8 新游戏",
       "total": 72,
-      "added": 37
+      "added": 43
     },
     {
       "ok": false,
@@ -99,55 +99,55 @@
       "sourceId": "lagged-new",
       "sourceName": "Lagged 新游戏",
       "total": 82,
-      "added": 0
+      "added": 8
     },
     {
       "ok": true,
       "sourceId": "trends-rising-7d-itch-io",
       "sourceName": "Trends上涨 7天 · itch io",
       "total": 8,
-      "added": 2
+      "added": 3
     },
     {
       "ok": true,
       "sourceId": "trends-rising-30d-itch-io",
       "sourceName": "Trends上涨 30天 · itch io",
-      "total": 9,
-      "added": 2
+      "total": 16,
+      "added": 10
     },
     {
       "ok": true,
       "sourceId": "trends-rising-7d-indie-game",
       "sourceName": "Trends上涨 7天 · indie game",
       "total": 14,
-      "added": 6
+      "added": 3
     },
     {
       "ok": true,
       "sourceId": "trends-rising-30d-indie-game",
       "sourceName": "Trends上涨 30天 · indie game",
-      "total": 19,
-      "added": 4
+      "total": 18,
+      "added": 3
     },
     {
       "ok": true,
       "sourceId": "trends-rising-7d-horror-game",
       "sourceName": "Trends上涨 7天 · horror game",
-      "total": 6,
-      "added": 3
+      "total": 9,
+      "added": 5
     },
     {
       "ok": true,
       "sourceId": "trends-rising-30d-horror-game",
       "sourceName": "Trends上涨 30天 · horror game",
-      "total": 10,
-      "added": 8
+      "total": 19,
+      "added": 16
     }
   ],
   "seoVerified": 0,
   "seoErrors": 0,
   "fastModelVersion": 3,
-  "fastPassedCount": 419,
+  "fastPassedCount": 420,
   "fastWatchCount": 220,
   "fastRejectedCount": 411,
   "youtubeEnabled": false,
@@ -161,9 +161,9 @@
   "risingDiscoveryRan": true,
   "seoModelVersion": 5,
   "trendModelVersion": 4,
-  "seoPassedCount": 926,
-  "trendEligibleCount": 342,
-  "trendPendingCount": 342,
+  "seoPassedCount": 927,
+  "trendEligibleCount": 343,
+  "trendPendingCount": 343,
   "trendValidatedCount": 275,
   "risingCount": 4,
   "globalRisingCount": 0,
@@ -171,9 +171,9 @@
     "independent": 0,
     "test-now": 0,
     "page": 2,
-    "watch": 519,
+    "watch": 520,
     "reject": 0,
-    "pending": 2479,
+    "pending": 2478,
     "error": 0
   },
   "trendProvider": "serpapi",
@@ -193,7 +193,7 @@
   },
   "apifyConfigured": false,
   "apifyAccountStatus": {
-    "checkedAt": "2026-12-19T11:00:11.638Z",
+    "checkedAt": "2026-12-19T15:53:18.286Z",
     "configured": false,
     "ok": false,
     "provider": "apify",
@@ -212,7 +212,7 @@
   "seoProvider": "duckduckgo-html",
   "seoProviderCounts": {
     "duckduckgo+autocomplete": 103,
-    "evidence-fallback": 702,
+    "evidence-fallback": 703,
     "serper+autocomplete": 247
   },
   "serperConfigured": false,
@@ -242,9 +242,9 @@
   },
   "siteTypeModelVersion": 2,
   "siteTypeCounts": {
-    "online": 1614,
+    "online": 1613,
     "wiki": 478,
-    "pending": 908
+    "pending": 909
   },
   "wikiPrelaunchModelVersion": 2,
   "wikiPrelaunchCounts": {
@@ -274,12 +274,12 @@
     "errors": 0,
     "quotaStopped": false,
     "verifiedNames": [],
-    "ranAt": "2026-12-19T11:00:36.087Z"
+    "ranAt": "2026-12-19T15:53:41.730Z"
   },
   "evidenceSeoFallback": {
     "enabled": true,
     "limit": 180,
-    "pendingCount": 1950,
+    "pendingCount": 1949,
     "eligibleCount": 1,
     "queueSize": 1,
     "verified": 1,
@@ -296,9 +296,9 @@
       "pending": 0
     },
     "verifiedNames": [
-      "Hidden Objects : The Holiday Heist"
+      "CIRCUIT BREAKER"
     ],
-    "ranAt": "2026-12-19T11:00:36.704Z"
+    "ranAt": "2026-12-19T15:53:42.571Z"
   },
   "socialBuzzVerification": {
     "modelVersion": 3,
@@ -320,10 +320,10 @@
       "x": 0,
       "tiktok": 0
     },
-    "ranAt": "2026-12-19T11:00:37.535Z"
+    "ranAt": "2026-12-19T15:53:43.959Z"
   },
   "serpApiAccountStatus": {
-    "checkedAt": "2026-12-19T11:00:37.580Z",
+    "checkedAt": "2026-12-19T15:53:44.026Z",
     "accountApiConsumesSearchCredits": false,
     "configuredKeys": 0,
     "workingKeys": 0,
@@ -380,7 +380,7 @@
     "monthlyLimit": 0,
     "dailyLimit": 0,
     "accounts": {},
-    "updatedAt": "2026-12-19T11:00:37.690Z"
+    "updatedAt": "2026-12-19T15:53:44.136Z"
   },
   "serpApiQuotaFill": {
     "configuredSlots": 0
@@ -433,16 +433,16 @@
       "strategic": 0
     },
     "pendingByChannel": {
-      "online": 388,
-      "wiki": 175
+      "online": 389,
+      "wiki": 173
     },
     "pendingByTier": {
-      "strong": 291,
+      "strong": 292,
       "secondary": 154,
-      "strategic": 118
+      "strategic": 116
     },
     "verifiedNames": [],
     "errorNames": [],
-    "ranAt": "2026-12-19T11:00:38.097Z"
+    "ranAt": "2026-12-19T15:53:44.911Z"
   }
 }
