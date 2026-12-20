@@ -1,42 +1,42 @@
 {
-  "generatedAt": "2026-12-20T01:54:19.421Z",
+  "generatedAt": "2026-12-20T08:05:12.593Z",
   "totalCandidates": 3000,
   "pendingSeo": 1947,
   "channelCounts": {
-    "pending": 810,
+    "pending": 813,
     "wiki": 7,
-    "online": 1130
+    "online": 1127
   },
   "fastClassCounts": {
-    "pending:pending": 810,
+    "pending:pending": 813,
     "wiki:pending": 7,
-    "online:pending": 1130
+    "online:pending": 1127
   },
   "strategicCounts": {
-    "pending:0": 808,
+    "pending:0": 811,
     "wiki:0": 5,
     "online:3": 9,
     "online:2": 622,
-    "online:1": 499,
+    "online:1": 496,
     "wiki:1": 2,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1082
+      "count": 1079
     },
     {
       "id": "itch-newest-web",
-      "count": 1064
+      "count": 1061
     },
     {
       "id": "itch-new-feed",
-      "count": 1012
+      "count": 1009
     },
     {
       "id": "trends-rising-7d",
-      "count": 706
+      "count": 709
     },
     {
       "id": "itch-new-popular-web",
@@ -48,11 +48,11 @@
     },
     {
       "id": "trends-rising-30d",
-      "count": 510
+      "count": 511
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 330
+      "count": 332
     },
     {
       "id": "trends-rising-30d-horror-game",
@@ -64,11 +64,11 @@
     },
     {
       "id": "trends-rising-30d-indie-game",
-      "count": 147
+      "count": 148
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 135
+      "count": 136
     },
     {
       "id": "trends-rising-30d-itch-io",
@@ -418,6 +418,25 @@
         "itch-new",
         "itch-newest-web",
         "steam-popular-new"
+      ]
+    },
+    {
+      "name": "Ant Colony",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 17,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
       ]
     },
     {
@@ -1110,25 +1129,6 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 0,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "dress up fangame",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 12,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [
