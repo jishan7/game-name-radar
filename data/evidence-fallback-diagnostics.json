@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T08:05:12.593Z",
+  "generatedAt": "2026-12-20T14:30:40.986Z",
   "totalCandidates": 3000,
   "pendingSeo": 1947,
   "channelCounts": {
@@ -16,23 +16,23 @@
     "pending:0": 811,
     "wiki:0": 5,
     "online:3": 9,
-    "online:2": 622,
-    "online:1": 496,
+    "online:2": 624,
+    "online:1": 494,
     "wiki:1": 2,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1079
+      "count": 1078
     },
     {
       "id": "itch-newest-web",
-      "count": 1061
+      "count": 1060
     },
     {
       "id": "itch-new-feed",
-      "count": 1009
+      "count": 1008
     },
     {
       "id": "trends-rising-7d",
@@ -40,11 +40,11 @@
     },
     {
       "id": "itch-new-popular-web",
-      "count": 613
+      "count": 614
     },
     {
       "id": "itch-popular",
-      "count": 613
+      "count": 614
     },
     {
       "id": "trends-rising-30d",
@@ -111,11 +111,11 @@
       "count": 12
     },
     {
-      "id": "steam-top-wishlist",
-      "count": 6
+      "id": "y8-new",
+      "count": 7
     },
     {
-      "id": "y8-new",
+      "id": "steam-top-wishlist",
       "count": 6
     },
     {
@@ -128,7 +128,7 @@
     },
     {
       "id": "crazygames-new",
-      "count": 1
+      "count": 2
     }
   ],
   "samples": [
@@ -818,6 +818,25 @@
       ]
     },
     {
+      "name": "People Playground: Ultimate Contraption, Syringe & Armor Pack",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
+      ]
+    },
+    {
       "name": "Backyard To Mars",
       "channel": "online",
       "fastClass": "pending",
@@ -1118,25 +1137,6 @@
         "itch-popular",
         "itch-featured-feed",
         "itch-featured"
-      ]
-    },
-    {
-      "name": "One Like = One Prayer",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
       ]
     }
   ]
