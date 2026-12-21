@@ -1,9 +1,9 @@
 {
-  "scannedAt": "2026-12-20T22:20:30.238Z",
+  "scannedAt": "2026-12-21T01:33:27.745Z",
   "targetMarket": "US_GLOBAL",
   "primaryMarket": "US",
   "referenceMarket": "WORLDWIDE",
-  "totalAdded": 184,
+  "totalAdded": 204,
   "sources": [
     {
       "ok": true,
@@ -13,36 +13,39 @@
       "added": 36
     },
     {
-      "ok": false,
+      "ok": true,
       "sourceId": "itch-new-popular-web",
       "sourceName": "itch.io New & Popular",
-      "error": "远程站点返回 429"
+      "total": 36,
+      "added": 5
     },
     {
-      "ok": false,
+      "ok": true,
       "sourceId": "itch-new-feed",
       "sourceName": "itch.io New Feed",
-      "error": "远程站点返回 429"
+      "total": 36,
+      "added": 36
     },
     {
-      "ok": false,
+      "ok": true,
       "sourceId": "itch-featured-feed",
       "sourceName": "itch.io Featured Feed",
-      "error": "远程站点返回 429"
+      "total": 10,
+      "added": 0
     },
     {
       "ok": true,
       "sourceId": "steam-top-wishlist",
       "sourceName": "Steam Top Wishlists",
       "total": 50,
-      "added": 6
+      "added": 1
     },
     {
       "ok": true,
       "sourceId": "steam-popular-new",
       "sourceName": "Steam 热门新发行",
       "total": 50,
-      "added": 47
+      "added": 6
     },
     {
       "ok": true,
@@ -63,7 +66,7 @@
       "sourceId": "newgrounds-latest",
       "sourceName": "Newgrounds 最新通过作品",
       "total": 12,
-      "added": 6
+      "added": 3
     },
     {
       "ok": true,
@@ -84,7 +87,7 @@
       "sourceId": "y8-new",
       "sourceName": "Y8 新游戏",
       "total": 72,
-      "added": 39
+      "added": 40
     },
     {
       "ok": false,
@@ -100,40 +103,46 @@
       "added": 0
     },
     {
-      "ok": false,
+      "ok": true,
       "sourceId": "trends-rising-7d-itch-io",
       "sourceName": "Trends上涨 7天 · itch io",
-      "error": "Unexpected token 'L', \"L><HEAD><m\"... is not valid JSON"
+      "total": 12,
+      "added": 6
     },
     {
-      "ok": false,
+      "ok": true,
       "sourceId": "trends-rising-30d-itch-io",
       "sourceName": "Trends上涨 30天 · itch io",
-      "error": "Unexpected token 'L', \"L><HEAD><m\"... is not valid JSON"
+      "total": 18,
+      "added": 4
     },
     {
-      "ok": false,
+      "ok": true,
       "sourceId": "trends-rising-7d-indie-game",
       "sourceName": "Trends上涨 7天 · indie game",
-      "error": "Unexpected token 'L', \"L><HEAD><m\"... is not valid JSON"
+      "total": 4,
+      "added": 0
     },
     {
-      "ok": false,
+      "ok": true,
       "sourceId": "trends-rising-30d-indie-game",
       "sourceName": "Trends上涨 30天 · indie game",
-      "error": "Unexpected token 'L', \"L><HEAD><m\"... is not valid JSON"
+      "total": 15,
+      "added": 8
     },
     {
-      "ok": false,
+      "ok": true,
       "sourceId": "trends-rising-7d-horror-game",
       "sourceName": "Trends上涨 7天 · horror game",
-      "error": "Unexpected token 'L', \"L><HEAD><m\"... is not valid JSON"
+      "total": 13,
+      "added": 6
     },
     {
-      "ok": false,
+      "ok": true,
       "sourceId": "trends-rising-30d-horror-game",
       "sourceName": "Trends上涨 30天 · horror game",
-      "error": "Unexpected token 'L', \"L><HEAD><m\"... is not valid JSON"
+      "total": 8,
+      "added": 3
     }
   ],
   "seoVerified": 0,
@@ -141,7 +150,7 @@
   "fastModelVersion": 3,
   "fastPassedCount": 423,
   "fastWatchCount": 218,
-  "fastRejectedCount": 413,
+  "fastRejectedCount": 414,
   "youtubeEnabled": false,
   "youtubeConfigured": false,
   "youtubeVerified": 0,
@@ -153,7 +162,7 @@
   "risingDiscoveryRan": true,
   "seoModelVersion": 5,
   "trendModelVersion": 4,
-  "seoPassedCount": 930,
+  "seoPassedCount": 931,
   "trendEligibleCount": 346,
   "trendPendingCount": 346,
   "trendValidatedCount": 275,
@@ -185,7 +194,7 @@
   },
   "apifyConfigured": false,
   "apifyAccountStatus": {
-    "checkedAt": "2026-12-20T22:20:29.259Z",
+    "checkedAt": "2026-12-21T01:33:26.931Z",
     "configured": false,
     "ok": false,
     "provider": "apify",
@@ -222,7 +231,7 @@
   "googleCseUsage": {
     "enabled": false,
     "configuredSlots": 0,
-    "day": "2026-12-20",
+    "day": "2026-12-21",
     "totalDayUsed": 0,
     "totalDailyLimit": 0,
     "slots": {},
@@ -234,9 +243,9 @@
   },
   "siteTypeModelVersion": 2,
   "siteTypeCounts": {
-    "online": 1607,
+    "online": 1604,
     "wiki": 479,
-    "pending": 914
+    "pending": 917
   },
   "wikiPrelaunchModelVersion": 2,
   "wikiPrelaunchCounts": {
@@ -256,7 +265,7 @@
     "limit": 90,
     "onlineLimit": 63,
     "wikiLimit": 27,
-    "queueSize": 84,
+    "queueSize": 83,
     "verified": 0,
     "verifiedByChannel": {
       "online": 0,
@@ -266,31 +275,29 @@
     "errors": 0,
     "quotaStopped": false,
     "verifiedNames": [],
-    "ranAt": "2026-12-20T22:20:52.278Z"
+    "ranAt": "2026-12-21T01:33:49.369Z"
   },
   "evidenceSeoFallback": {
     "enabled": true,
     "limit": 180,
-    "pendingCount": 1946,
-    "eligibleCount": 1,
-    "queueSize": 1,
-    "verified": 1,
+    "pendingCount": 1945,
+    "eligibleCount": 0,
+    "queueSize": 0,
+    "verified": 0,
     "channelVerified": {
       "online": 0,
-      "wiki": 1,
+      "wiki": 0,
       "pending": 0
     },
     "fastRecalculated": {
       "pass": 0,
       "watch": 0,
-      "weak": 1,
+      "weak": 0,
       "reject": 0,
       "pending": 0
     },
-    "verifiedNames": [
-      "Ant Mill Inc"
-    ],
-    "ranAt": "2026-12-20T22:20:52.820Z"
+    "verifiedNames": [],
+    "ranAt": "2026-12-21T01:33:50.068Z"
   },
   "socialBuzzVerification": {
     "modelVersion": 3,
@@ -312,10 +319,10 @@
       "x": 0,
       "tiktok": 0
     },
-    "ranAt": "2026-12-20T22:20:53.665Z"
+    "ranAt": "2026-12-21T01:33:51.138Z"
   },
   "serpApiAccountStatus": {
-    "checkedAt": "2026-12-20T22:20:53.719Z",
+    "checkedAt": "2026-12-21T01:33:51.190Z",
     "accountApiConsumesSearchCredits": false,
     "configuredKeys": 0,
     "workingKeys": 0,
@@ -367,12 +374,12 @@
     "configuredSlots": 0,
     "month": "2026-12",
     "monthUsed": 0,
-    "day": "2026-12-20",
+    "day": "2026-12-21",
     "dayUsed": 0,
     "monthlyLimit": 0,
     "dailyLimit": 0,
     "accounts": {},
-    "updatedAt": "2026-12-20T22:20:53.784Z"
+    "updatedAt": "2026-12-21T01:33:51.310Z"
   },
   "serpApiQuotaFill": {
     "configuredSlots": 0
@@ -435,6 +442,6 @@
     },
     "verifiedNames": [],
     "errorNames": [],
-    "ranAt": "2026-12-20T22:20:54.213Z"
+    "ranAt": "2026-12-21T01:33:51.866Z"
   }
 }
