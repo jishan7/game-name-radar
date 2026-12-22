@@ -1,42 +1,42 @@
 {
-  "generatedAt": "2026-12-22T14:58:35.393Z",
+  "generatedAt": "2026-12-22T20:50:50.538Z",
   "totalCandidates": 3000,
   "pendingSeo": 1945,
   "channelCounts": {
-    "pending": 828,
+    "pending": 830,
     "wiki": 7,
-    "online": 1110
+    "online": 1108
   },
   "fastClassCounts": {
-    "pending:pending": 828,
+    "pending:pending": 830,
     "wiki:pending": 7,
-    "online:pending": 1110
+    "online:pending": 1108
   },
   "strategicCounts": {
-    "pending:0": 825,
+    "pending:0": 827,
     "wiki:0": 5,
     "online:3": 9,
     "online:2": 625,
-    "online:1": 476,
+    "online:1": 474,
     "wiki:1": 2,
     "pending:1": 3
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1062
+      "count": 1060
     },
     {
       "id": "itch-newest-web",
-      "count": 1044
+      "count": 1042
     },
     {
       "id": "itch-new-feed",
-      "count": 992
+      "count": 990
     },
     {
       "id": "trends-rising-7d",
-      "count": 723
+      "count": 725
     },
     {
       "id": "itch-new-popular-web",
@@ -48,7 +48,7 @@
     },
     {
       "id": "trends-rising-30d",
-      "count": 519
+      "count": 521
     },
     {
       "id": "trends-rising-7d-horror-game",
@@ -60,11 +60,11 @@
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 270
+      "count": 272
     },
     {
       "id": "trends-rising-30d-indie-game",
-      "count": 149
+      "count": 150
     },
     {
       "id": "trends-rising-7d-itch-io",
@@ -72,7 +72,7 @@
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 109
+      "count": 110
     },
     {
       "id": "steam-latest-indie",
@@ -856,25 +856,6 @@
       ]
     },
     {
-      "name": "People Playground: Ultimate Contraption, Syringe & Armor Pack",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
       "name": "Backyard To Mars",
       "channel": "online",
       "fastClass": "pending",
@@ -1123,6 +1104,25 @@
     },
     {
       "name": "Crush It!",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
+      ]
+    },
+    {
+      "name": "Incremental Fortress",
       "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
