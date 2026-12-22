@@ -1,62 +1,62 @@
 {
-  "generatedAt": "2026-12-22T00:30:32.875Z",
+  "generatedAt": "2026-12-22T07:02:58.683Z",
   "totalCandidates": 3000,
   "pendingSeo": 1945,
   "channelCounts": {
-    "pending": 822,
+    "pending": 827,
     "wiki": 7,
-    "online": 1116
+    "online": 1111
   },
   "fastClassCounts": {
-    "pending:pending": 822,
+    "pending:pending": 827,
     "wiki:pending": 7,
-    "online:pending": 1116
+    "online:pending": 1111
   },
   "strategicCounts": {
-    "pending:0": 820,
+    "pending:0": 825,
     "wiki:0": 5,
     "online:3": 9,
-    "online:2": 623,
-    "online:1": 484,
+    "online:2": 625,
+    "online:1": 477,
     "wiki:1": 2,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1068
+      "count": 1063
     },
     {
       "id": "itch-newest-web",
-      "count": 1050
+      "count": 1045
     },
     {
       "id": "itch-new-feed",
-      "count": 998
+      "count": 993
     },
     {
       "id": "trends-rising-7d",
-      "count": 718
+      "count": 723
     },
     {
       "id": "itch-new-popular-web",
-      "count": 614
+      "count": 616
     },
     {
       "id": "itch-popular",
-      "count": 614
+      "count": 616
     },
     {
       "id": "trends-rising-30d",
-      "count": 517
+      "count": 519
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 335
+      "count": 339
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 278
+      "count": 279
     },
     {
       "id": "trends-rising-7d-indie-game",
@@ -68,11 +68,11 @@
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 140
+      "count": 141
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 108
+      "count": 109
     },
     {
       "id": "steam-latest-indie",
@@ -418,6 +418,44 @@
         "itch-new",
         "itch-newest-web",
         "steam-popular-new"
+      ]
+    },
+    {
+      "name": "Clara is a bit Odd",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 17,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 4,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
+      ]
+    },
+    {
+      "name": "Defrag the Universe",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 17,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 6,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
       ]
     },
     {
@@ -1100,43 +1138,6 @@
         "itch-new-feed",
         "itch-new-popular-web",
         "itch-popular"
-      ]
-    },
-    {
-      "name": "Incremental Fortress",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "Idlecraft",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 5,
-      "strategicCount": 2,
-      "sourceCount": 4,
-      "sourceIds": [
-        "itch-new-popular-web",
-        "itch-popular",
-        "itch-featured-feed",
-        "itch-featured"
       ]
     }
   ]
