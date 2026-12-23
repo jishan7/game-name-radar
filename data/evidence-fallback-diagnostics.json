@@ -1,62 +1,62 @@
 {
-  "generatedAt": "2026-12-22T20:50:50.538Z",
+  "generatedAt": "2026-12-23T01:22:24.845Z",
   "totalCandidates": 3000,
   "pendingSeo": 1945,
   "channelCounts": {
-    "pending": 830,
-    "wiki": 7,
-    "online": 1108
+    "pending": 833,
+    "wiki": 6,
+    "online": 1106
   },
   "fastClassCounts": {
-    "pending:pending": 830,
-    "wiki:pending": 7,
-    "online:pending": 1108
+    "pending:pending": 833,
+    "wiki:pending": 6,
+    "online:pending": 1106
   },
   "strategicCounts": {
-    "pending:0": 827,
+    "pending:0": 830,
     "wiki:0": 5,
     "online:3": 9,
-    "online:2": 625,
-    "online:1": 474,
-    "wiki:1": 2,
+    "online:2": 626,
+    "online:1": 471,
+    "wiki:1": 1,
     "pending:1": 3
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1060
+      "count": 1058
     },
     {
       "id": "itch-newest-web",
-      "count": 1042
+      "count": 1040
     },
     {
       "id": "itch-new-feed",
-      "count": 990
+      "count": 988
     },
     {
       "id": "trends-rising-7d",
-      "count": 725
+      "count": 727
     },
     {
       "id": "itch-new-popular-web",
-      "count": 616
+      "count": 617
     },
     {
       "id": "itch-popular",
-      "count": 616
+      "count": 617
     },
     {
       "id": "trends-rising-30d",
-      "count": 521
+      "count": 524
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 339
+      "count": 340
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 279
+      "count": 281
     },
     {
       "id": "trends-rising-7d-indie-game",
@@ -68,11 +68,11 @@
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 141
+      "count": 142
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 110
+      "count": 111
     },
     {
       "id": "steam-latest-indie",
@@ -108,7 +108,7 @@
     },
     {
       "id": "steam-popular-new",
-      "count": 12
+      "count": 11
     },
     {
       "id": "steam-top-wishlist",
@@ -856,6 +856,25 @@
       ]
     },
     {
+      "name": "Idle Fantasy Shop",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 6,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
+      ]
+    },
+    {
       "name": "Backyard To Mars",
       "channel": "online",
       "fastClass": "pending",
@@ -1104,25 +1123,6 @@
     },
     {
       "name": "Crush It!",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "Incremental Fortress",
       "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
