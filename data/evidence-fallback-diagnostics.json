@@ -1,50 +1,50 @@
 {
-  "generatedAt": "2026-12-23T01:22:24.845Z",
+  "generatedAt": "2026-12-23T07:51:01.457Z",
   "totalCandidates": 3000,
   "pendingSeo": 1945,
   "channelCounts": {
-    "pending": 833,
+    "pending": 834,
     "wiki": 6,
-    "online": 1106
+    "online": 1105
   },
   "fastClassCounts": {
-    "pending:pending": 833,
+    "pending:pending": 834,
     "wiki:pending": 6,
-    "online:pending": 1106
+    "online:pending": 1105
   },
   "strategicCounts": {
-    "pending:0": 830,
+    "pending:0": 831,
     "wiki:0": 5,
     "online:3": 9,
-    "online:2": 626,
-    "online:1": 471,
+    "online:2": 627,
+    "online:1": 469,
     "wiki:1": 1,
     "pending:1": 3
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1058
+      "count": 1057
     },
     {
       "id": "itch-newest-web",
-      "count": 1040
+      "count": 1039
     },
     {
       "id": "itch-new-feed",
-      "count": 988
+      "count": 987
     },
     {
       "id": "trends-rising-7d",
-      "count": 727
+      "count": 728
     },
     {
       "id": "itch-new-popular-web",
-      "count": 617
+      "count": 618
     },
     {
       "id": "itch-popular",
-      "count": 617
+      "count": 618
     },
     {
       "id": "trends-rising-30d",
@@ -68,7 +68,7 @@
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 142
+      "count": 143
     },
     {
       "id": "trends-rising-30d-itch-io",
@@ -421,6 +421,25 @@
       ]
     },
     {
+      "name": "Undersong",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 17,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
+      ]
+    },
+    {
       "name": "Clara is a bit Odd",
       "channel": "online",
       "fastClass": "pending",
@@ -448,25 +467,6 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 6,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "Ant Colony",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 17,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [
