@@ -1,42 +1,42 @@
 {
-  "generatedAt": "2026-12-24T15:41:19.113Z",
+  "generatedAt": "2026-12-24T20:52:08.227Z",
   "totalCandidates": 3000,
   "pendingSeo": 1942,
   "channelCounts": {
-    "pending": 846,
+    "pending": 851,
     "wiki": 6,
-    "online": 1090
+    "online": 1085
   },
   "fastClassCounts": {
-    "pending:pending": 846,
+    "pending:pending": 851,
     "wiki:pending": 6,
-    "online:pending": 1090
+    "online:pending": 1085
   },
   "strategicCounts": {
-    "pending:0": 843,
+    "pending:0": 848,
     "wiki:0": 5,
     "online:3": 9,
     "online:2": 627,
-    "online:1": 454,
+    "online:1": 449,
     "wiki:1": 1,
     "pending:1": 3
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1042
+      "count": 1037
     },
     {
       "id": "itch-newest-web",
-      "count": 1024
+      "count": 1019
     },
     {
       "id": "itch-new-feed",
-      "count": 972
+      "count": 967
     },
     {
       "id": "trends-rising-7d",
-      "count": 739
+      "count": 743
     },
     {
       "id": "itch-new-popular-web",
@@ -48,11 +48,11 @@
     },
     {
       "id": "trends-rising-30d",
-      "count": 530
+      "count": 534
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 350
+      "count": 352
     },
     {
       "id": "trends-rising-30d-horror-game",
@@ -68,11 +68,11 @@
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 144
+      "count": 146
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 111
+      "count": 115
     },
     {
       "id": "steam-latest-indie",
@@ -448,25 +448,6 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 4,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "Defrag the Universe",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 17,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 6,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [
@@ -857,6 +838,25 @@
     },
     {
       "name": "Idle Fantasy Shop",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 6,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
+      ]
+    },
+    {
+      "name": "Defrag the Universe",
       "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
