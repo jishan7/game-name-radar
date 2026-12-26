@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-26T14:11:40.215Z",
+  "generatedAt": "2026-12-26T18:50:54.216Z",
   "totalCandidates": 3000,
-  "pendingSeo": 1941,
+  "pendingSeo": 1940,
   "channelCounts": {
     "pending": 858,
     "wiki": 6,
-    "online": 1077
+    "online": 1076
   },
   "fastClassCounts": {
     "pending:pending": 858,
     "wiki:pending": 6,
-    "online:pending": 1077
+    "online:pending": 1076
   },
   "strategicCounts": {
     "pending:0": 856,
     "wiki:0": 5,
     "online:3": 9,
-    "online:2": 628,
+    "online:2": 627,
     "online:1": 440,
     "wiki:1": 1,
     "pending:1": 2
@@ -119,16 +119,16 @@
       "count": 6
     },
     {
-      "id": "lagged-new",
-      "count": 4
-    },
-    {
       "id": "poki-new",
       "count": 4
     },
     {
+      "id": "lagged-new",
+      "count": 3
+    },
+    {
       "id": "crazygames-new",
-      "count": 2
+      "count": 1
     }
   ],
   "samples": [
