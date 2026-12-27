@@ -1,30 +1,30 @@
 {
-  "scannedAt": "2026-12-26T22:46:24.512Z",
+  "scannedAt": "2026-12-27T01:56:28.815Z",
   "targetMarket": "US_GLOBAL",
   "primaryMarket": "US",
   "referenceMarket": "WORLDWIDE",
-  "totalAdded": 214,
+  "totalAdded": 250,
   "sources": [
     {
       "ok": true,
       "sourceId": "itch-newest-web",
       "sourceName": "itch.io 最新网页游戏",
       "total": 36,
-      "added": 36
+      "added": 35
     },
     {
       "ok": true,
       "sourceId": "itch-new-popular-web",
       "sourceName": "itch.io New & Popular",
       "total": 36,
-      "added": 3
+      "added": 0
     },
     {
       "ok": true,
       "sourceId": "itch-new-feed",
       "sourceName": "itch.io New Feed",
       "total": 36,
-      "added": 34
+      "added": 36
     },
     {
       "ok": true,
@@ -45,7 +45,7 @@
       "sourceId": "steam-popular-new",
       "sourceName": "Steam 热门新发行",
       "total": 50,
-      "added": 30
+      "added": 49
     },
     {
       "ok": true,
@@ -66,7 +66,7 @@
       "sourceId": "newgrounds-latest",
       "sourceName": "Newgrounds 最新通过作品",
       "total": 12,
-      "added": 2
+      "added": 4
     },
     {
       "ok": true,
@@ -80,14 +80,14 @@
       "sourceId": "poki-new",
       "sourceName": "Poki 新游戏",
       "total": 141,
-      "added": 0
+      "added": 4
     },
     {
       "ok": true,
       "sourceId": "y8-new",
       "sourceName": "Y8 新游戏",
       "total": 72,
-      "added": 42
+      "added": 46
     },
     {
       "ok": false,
@@ -106,49 +106,49 @@
       "ok": true,
       "sourceId": "trends-rising-7d-itch-io",
       "sourceName": "Trends上涨 7天 · itch io",
-      "total": 17,
-      "added": 3
+      "total": 13,
+      "added": 5
     },
     {
       "ok": true,
       "sourceId": "trends-rising-30d-itch-io",
       "sourceName": "Trends上涨 30天 · itch io",
-      "total": 20,
+      "total": 13,
       "added": 5
     },
     {
       "ok": true,
       "sourceId": "trends-rising-7d-indie-game",
       "sourceName": "Trends上涨 7天 · indie game",
-      "total": 10,
-      "added": 2
+      "total": 7,
+      "added": 3
     },
     {
       "ok": true,
       "sourceId": "trends-rising-30d-indie-game",
       "sourceName": "Trends上涨 30天 · indie game",
-      "total": 20,
+      "total": 18,
       "added": 3
     },
     {
       "ok": true,
       "sourceId": "trends-rising-7d-horror-game",
       "sourceName": "Trends上涨 7天 · horror game",
-      "total": 17,
-      "added": 1
+      "total": 21,
+      "added": 7
     },
     {
       "ok": true,
       "sourceId": "trends-rising-30d-horror-game",
       "sourceName": "Trends上涨 30天 · horror game",
-      "total": 14,
+      "total": 11,
       "added": 3
     }
   ],
   "seoVerified": 0,
   "seoErrors": 0,
   "fastModelVersion": 3,
-  "fastPassedCount": 428,
+  "fastPassedCount": 429,
   "fastWatchCount": 218,
   "fastRejectedCount": 414,
   "youtubeEnabled": false,
@@ -162,9 +162,9 @@
   "risingDiscoveryRan": true,
   "seoModelVersion": 5,
   "trendModelVersion": 4,
-  "seoPassedCount": 936,
-  "trendEligibleCount": 351,
-  "trendPendingCount": 351,
+  "seoPassedCount": 937,
+  "trendEligibleCount": 352,
+  "trendPendingCount": 352,
   "trendValidatedCount": 275,
   "risingCount": 4,
   "globalRisingCount": 0,
@@ -172,9 +172,9 @@
     "independent": 0,
     "test-now": 0,
     "page": 2,
-    "watch": 526,
+    "watch": 527,
     "reject": 0,
-    "pending": 2472,
+    "pending": 2471,
     "error": 0
   },
   "trendProvider": "serpapi",
@@ -194,7 +194,7 @@
   },
   "apifyConfigured": false,
   "apifyAccountStatus": {
-    "checkedAt": "2026-12-26T22:46:23.564Z",
+    "checkedAt": "2026-12-27T01:56:28.022Z",
     "configured": false,
     "ok": false,
     "provider": "apify",
@@ -213,7 +213,7 @@
   "seoProvider": "duckduckgo-html",
   "seoProviderCounts": {
     "duckduckgo+autocomplete": 103,
-    "evidence-fallback": 712,
+    "evidence-fallback": 713,
     "serper+autocomplete": 247
   },
   "serperConfigured": false,
@@ -231,7 +231,7 @@
   "googleCseUsage": {
     "enabled": false,
     "configuredSlots": 0,
-    "day": "2026-12-26",
+    "day": "2026-12-27",
     "totalDayUsed": 0,
     "totalDailyLimit": 0,
     "slots": {},
@@ -243,9 +243,9 @@
   },
   "siteTypeModelVersion": 2,
   "siteTypeCounts": {
-    "online": 1564,
+    "online": 1563,
     "wiki": 478,
-    "pending": 958
+    "pending": 959
   },
   "wikiPrelaunchModelVersion": 2,
   "wikiPrelaunchCounts": {
@@ -275,12 +275,12 @@
     "errors": 0,
     "quotaStopped": false,
     "verifiedNames": [],
-    "ranAt": "2026-12-26T22:46:49.721Z"
+    "ranAt": "2026-12-27T01:56:55.019Z"
   },
   "evidenceSeoFallback": {
     "enabled": true,
     "limit": 180,
-    "pendingCount": 1940,
+    "pendingCount": 1939,
     "eligibleCount": 1,
     "queueSize": 1,
     "verified": 1,
@@ -297,9 +297,9 @@
       "pending": 0
     },
     "verifiedNames": [
-      "Jelly Funny Celebrity"
+      "Christmas Village Rescue"
     ],
-    "ranAt": "2026-12-26T22:46:50.555Z"
+    "ranAt": "2026-12-27T01:56:55.709Z"
   },
   "socialBuzzVerification": {
     "modelVersion": 3,
@@ -321,10 +321,10 @@
       "x": 0,
       "tiktok": 0
     },
-    "ranAt": "2026-12-26T22:46:51.858Z"
+    "ranAt": "2026-12-27T01:56:56.779Z"
   },
   "serpApiAccountStatus": {
-    "checkedAt": "2026-12-26T22:46:51.925Z",
+    "checkedAt": "2026-12-27T01:56:56.830Z",
     "accountApiConsumesSearchCredits": false,
     "configuredKeys": 0,
     "workingKeys": 0,
@@ -376,12 +376,12 @@
     "configuredSlots": 0,
     "month": "2026-12",
     "monthUsed": 0,
-    "day": "2026-12-26",
+    "day": "2026-12-27",
     "dayUsed": 0,
     "monthlyLimit": 0,
     "dailyLimit": 0,
     "accounts": {},
-    "updatedAt": "2026-12-26T22:46:52.025Z"
+    "updatedAt": "2026-12-27T01:56:56.967Z"
   },
   "serpApiQuotaFill": {
     "configuredSlots": 0
@@ -434,16 +434,16 @@
       "strategic": 0
     },
     "pendingByChannel": {
-      "online": 397,
+      "online": 398,
       "wiki": 171
     },
     "pendingByTier": {
-      "strong": 300,
+      "strong": 301,
       "secondary": 152,
       "strategic": 116
     },
     "verifiedNames": [],
     "errorNames": [],
-    "ranAt": "2026-12-26T22:46:52.682Z"
+    "ranAt": "2026-12-27T01:56:57.677Z"
   }
 }
