@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T18:03:09.957Z",
+  "generatedAt": "2026-12-30T23:36:46.299Z",
   "totalCandidates": 3000,
   "pendingSeo": 1933,
   "channelCounts": {
@@ -16,8 +16,8 @@
     "pending:0": 880,
     "wiki:0": 5,
     "online:3": 9,
-    "online:2": 627,
-    "online:1": 409,
+    "online:2": 628,
+    "online:1": 408,
     "wiki:1": 1,
     "pending:1": 2
   },
@@ -40,11 +40,11 @@
     },
     {
       "id": "itch-new-popular-web",
-      "count": 618
+      "count": 619
     },
     {
       "id": "itch-popular",
-      "count": 618
+      "count": 619
     },
     {
       "id": "trends-rising-30d",
@@ -398,6 +398,26 @@
         "itch-new-popular-web",
         "itch-popular",
         "steam-popular-new"
+      ]
+    },
+    {
+      "name": "CRACK",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 20,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 2,
+      "sourceCount": 6,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "steam-popular-new",
+        "itch-new-popular-web",
+        "itch-popular"
       ]
     },
     {
@@ -1104,25 +1124,6 @@
     },
     {
       "name": "BH_Oilfield Callout UPDATE!",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "Crush It!",
       "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
