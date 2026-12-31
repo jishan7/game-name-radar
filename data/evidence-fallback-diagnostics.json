@@ -1,54 +1,54 @@
 {
-  "generatedAt": "2026-12-31T03:53:52.500Z",
+  "generatedAt": "2026-12-31T12:16:54.746Z",
   "totalCandidates": 3000,
   "pendingSeo": 1933,
   "channelCounts": {
-    "pending": 883,
+    "pending": 884,
     "wiki": 6,
-    "online": 1044
+    "online": 1043
   },
   "fastClassCounts": {
-    "pending:pending": 883,
+    "pending:pending": 884,
     "wiki:pending": 6,
-    "online:pending": 1044
+    "online:pending": 1043
   },
   "strategicCounts": {
-    "pending:0": 881,
+    "pending:0": 882,
     "wiki:0": 5,
     "online:3": 9,
-    "online:2": 628,
-    "online:1": 407,
+    "online:2": 630,
+    "online:1": 404,
     "wiki:1": 1,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 996
+      "count": 994
     },
     {
       "id": "itch-newest-web",
-      "count": 978
+      "count": 976
     },
     {
       "id": "itch-new-feed",
-      "count": 926
+      "count": 924
     },
     {
       "id": "trends-rising-7d",
-      "count": 775
+      "count": 776
     },
     {
       "id": "itch-new-popular-web",
-      "count": 619
+      "count": 620
     },
     {
       "id": "itch-popular",
-      "count": 619
+      "count": 620
     },
     {
       "id": "trends-rising-30d",
-      "count": 550
+      "count": 551
     },
     {
       "id": "trends-rising-7d-horror-game",
@@ -64,7 +64,7 @@
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 162
+      "count": 163
     },
     {
       "id": "trends-rising-30d-indie-game",
@@ -72,7 +72,7 @@
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 123
+      "count": 124
     },
     {
       "id": "steam-latest-indie",
@@ -111,20 +111,20 @@
       "count": 11
     },
     {
+      "id": "y8-new",
+      "count": 7
+    },
+    {
       "id": "steam-top-wishlist",
       "count": 6
     },
     {
-      "id": "y8-new",
-      "count": 6
+      "id": "lagged-new",
+      "count": 4
     },
     {
       "id": "poki-new",
       "count": 4
-    },
-    {
-      "id": "lagged-new",
-      "count": 3
     },
     {
       "id": "crazygames-new",
@@ -819,6 +819,25 @@
       ]
     },
     {
+      "name": "PurrHook",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
+      ]
+    },
+    {
       "name": "Undersong",
       "channel": "online",
       "fastClass": "pending",
@@ -1112,25 +1131,6 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 6,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "BH_Oilfield Callout UPDATE!",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [
