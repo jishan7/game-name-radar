@@ -1,12 +1,12 @@
 {
   "enabled": false,
   "configuredSlots": 0,
-  "month": "2026-12",
+  "month": "2027-01",
   "monthUsed": 0,
-  "day": "2026-12-31",
+  "day": "2027-01-01",
   "dayUsed": 0,
   "monthlyLimit": 0,
   "dailyLimit": 0,
   "accounts": {},
-  "updatedAt": "2026-12-31T19:54:52.897Z"
+  "updatedAt": "2027-01-01T01:23:13.244Z"
 }
