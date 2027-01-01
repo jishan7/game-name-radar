@@ -1,62 +1,62 @@
 {
-  "generatedAt": "2027-01-01T17:21:30.460Z",
+  "generatedAt": "2027-01-01T22:53:24.052Z",
   "totalCandidates": 3000,
   "pendingSeo": 1932,
   "channelCounts": {
-    "pending": 893,
-    "wiki": 6,
-    "online": 1033
+    "online": 1029,
+    "pending": 897,
+    "wiki": 6
   },
   "fastClassCounts": {
-    "pending:pending": 893,
-    "wiki:pending": 6,
-    "online:pending": 1033
+    "online:pending": 1029,
+    "pending:pending": 897,
+    "wiki:pending": 6
   },
   "strategicCounts": {
-    "pending:0": 891,
+    "online:1": 390,
+    "pending:0": 895,
     "wiki:0": 5,
     "online:3": 9,
-    "online:2": 629,
-    "online:1": 395,
+    "online:2": 630,
     "wiki:1": 1,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 985
+      "count": 980
     },
     {
       "id": "itch-newest-web",
-      "count": 967
+      "count": 962
     },
     {
       "id": "itch-new-feed",
-      "count": 915
+      "count": 910
     },
     {
       "id": "trends-rising-7d",
-      "count": 785
+      "count": 791
     },
     {
       "id": "itch-new-popular-web",
-      "count": 620
+      "count": 622
     },
     {
       "id": "itch-popular",
-      "count": 620
+      "count": 622
     },
     {
       "id": "trends-rising-30d",
-      "count": 554
+      "count": 557
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 367
+      "count": 370
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 296
+      "count": 299
     },
     {
       "id": "trends-rising-7d-indie-game",
@@ -64,7 +64,7 @@
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 165
+      "count": 168
     },
     {
       "id": "trends-rising-30d-indie-game",
@@ -421,6 +421,29 @@
       ]
     },
     {
+      "name": "The Last Train",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 20,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 6,
+      "strategicCount": 2,
+      "sourceCount": 9,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular",
+        "trends-rising-7d-horror-game",
+        "trends-rising-7d",
+        "trends-rising-30d-horror-game",
+        "trends-rising-30d"
+      ]
+    },
+    {
       "name": "Internet Cafe 98",
       "channel": "online",
       "fastClass": "pending",
@@ -438,6 +461,25 @@
         "itch-new",
         "itch-newest-web",
         "steam-popular-new"
+      ]
+    },
+    {
+      "name": "自動車教習所3D",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 17,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 23,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
       ]
     },
     {
@@ -1093,44 +1135,6 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 9,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "Halv3d",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 5,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "Idle Drop Merge",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 6,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [
