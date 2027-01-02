@@ -1,66 +1,66 @@
 {
-  "generatedAt": "2027-01-02T03:27:10.389Z",
+  "generatedAt": "2027-01-02T10:50:40.203Z",
   "totalCandidates": 3000,
   "pendingSeo": 1930,
   "channelCounts": {
-    "pending": 897,
+    "pending": 899,
     "wiki": 7,
-    "online": 1026
+    "online": 1024
   },
   "fastClassCounts": {
-    "pending:pending": 897,
+    "pending:pending": 899,
     "wiki:pending": 7,
-    "online:pending": 1026
+    "online:pending": 1024
   },
   "strategicCounts": {
-    "pending:0": 895,
+    "pending:0": 897,
     "wiki:0": 5,
     "online:3": 9,
-    "online:2": 629,
-    "online:1": 388,
+    "online:2": 630,
+    "online:1": 385,
     "wiki:1": 2,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 978
+      "count": 976
     },
     {
       "id": "itch-newest-web",
-      "count": 960
+      "count": 958
     },
     {
       "id": "itch-new-feed",
-      "count": 908
+      "count": 906
     },
     {
       "id": "trends-rising-7d",
-      "count": 789
+      "count": 791
     },
     {
       "id": "itch-new-popular-web",
-      "count": 620
+      "count": 621
     },
     {
       "id": "itch-popular",
-      "count": 620
+      "count": 621
     },
     {
       "id": "trends-rising-30d",
-      "count": 557
+      "count": 558
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 369
+      "count": 370
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 299
+      "count": 300
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 281
+      "count": 282
     },
     {
       "id": "trends-rising-7d-itch-io",
@@ -438,6 +438,25 @@
         "itch-new",
         "itch-newest-web",
         "steam-popular-new"
+      ]
+    },
+    {
+      "name": "Titan Crest",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 17,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
       ]
     },
     {
@@ -1112,25 +1131,6 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 9,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "Halv3d",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 5,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [
